@@ -1,0 +1,25 @@
+[project]
+name = "reflex"
+version = "0.1.0"
+description = "Kalshi lead-lag trading system"
+requires-python = ">=3.11"
+dependencies = [
+    "kalshi-python-sync>=3.2.0",
+    "websockets>=13.0",
+    "click>=8.1",
+    "pyyaml>=6.0",
+    "cryptography>=43.0",
+    "networkx>=3.3",
+    "numpy>=2.0",
+    "scikit-learn>=1.5",
+    "statsmodels>=0.14",
+    "rich>=13.7",
+    "pydantic>=2.7",
+]
+
+[project.scripts]
+reflex = "reflex.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
