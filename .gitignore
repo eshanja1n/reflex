@@ -1,0 +1,17 @@
+# Claude
+.claude/
+
+# Config and secrets
+config.yaml
+*.pem
+
+# Local databases
+*.db
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.venv/
