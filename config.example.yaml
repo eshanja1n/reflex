@@ -1,0 +1,18 @@
+auth:
+  api_key_id: "your-api-key-id"
+  private_key_path: "~/.kalshi/private_key.pem"
+
+trading:
+  edge_threshold: 0.05
+  max_position_contracts: 50
+  max_total_exposure_cents: 5000
+  cooldown_seconds: 30
+  min_liquidity_contracts: 5
+  order_type: "limit"
+
+discovery:
+  similarity_threshold: 0.3
+  max_markets: 500
+
+db_path: "reflex.db"
+log_level: "INFO"
